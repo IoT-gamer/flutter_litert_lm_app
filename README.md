@@ -43,7 +43,7 @@ pubspec.yaml            # Project dependencies
 ```
 
 ## ⚙️ Prerequisites
-* **Flutter SDK:** ^3.11.4
+* **Flutter SDK:** ^^3.14.3
 * **Android Device:** A physical device with a modern SoC (NPU/GPU support recommended).
 * **ADB:** Required for pushing the model file to the device.
 * **LiteRT-LM Model:** A `.litertlm` compatible model file.
